@@ -1,5 +1,3 @@
-Welcome to the web-skills wiki!
-
 # 프로젝트에서 해야 할 일
 
 - 이번 프로젝트는 WEB-SKILLS/src/data 안에 있는 .js파일을 열어 'text' 부분을 번역하는 것을 목표로 합니다.
